@@ -8,7 +8,7 @@ public class Main {
         StudentService studentService = new StudentService();
         CourseService courseService = new CourseService();
 
-        //main
+
         while (true) {
             System.out.println("\n--- LearnTrack Menu ---");
             System.out.println("1. Add Student");
